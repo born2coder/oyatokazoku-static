@@ -191,6 +191,7 @@ fs.copyFileSync(path.join(root, 'static', 'site.css'), path.join(output, 'assets
 fs.copyFileSync(path.join(root, 'static', 'site.js'), path.join(output, 'assets', 'site.js'));
 fs.copyFileSync(path.join(staticDir, 'guide-search.js'), path.join(output, 'assets', 'guide-search.js'));
 fs.copyFileSync(path.join(root, 'static', 'favicon.svg'), path.join(output, 'favicon.svg'));
+fs.copyFileSync(path.join(staticDir, 'ads.txt'), path.join(output, 'ads.txt'));
 
 const manifest = [];
 for (const page of pages) {
